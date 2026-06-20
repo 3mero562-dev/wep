@@ -1,8 +1,5 @@
 from fastapi import FastAPI
 import webhook
-from database import Base, engine
-
-Base.metadata.create_all(bind=engine)
 
 app = FastAPI(title="Cookies Lareen Auto Reply Service")
 
